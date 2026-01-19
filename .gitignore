@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+ENV/
+.env
+*.db
+*.sqlite
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
